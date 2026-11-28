@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 90 条 Gemini 4 Carbon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Carbon 一键 **复刻**。第一次写 Carbon 提示词？先看 [提示词写法](prompt-guide.md)。
+共 92 条 Gemini 4 Carbon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Carbon 一键 **复刻**。第一次写 Carbon 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -14,7 +14,7 @@
 - [图表图解](#data-viz) (1)
 - [讲解](#explainer) (2)
 - [动画](#anime) (1)
-- [测试对比](#comparison) (56)
+- [测试对比](#comparison) (58)
 - [模型展示](#showcase) (3)
 
 <a id="3d-scene"></a>
@@ -1583,6 +1583,34 @@ Watch the 15s side by side video below to see exactly when they break. 👇
 Which model's approach do you prefer?
  
 #Gemini #AIVideo #GenerativeAI #TechBenchmark #AI
+```
+
+### 三款模型生成的电影质感相机镜头短片
+
+[@karankendre](https://x.com/karankendre/status/2126591745131786427) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126591745131786427/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2126591745131786427?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+I gave Gemini 4 Neon, Carbon and Hydrogen one prompt: make a cinematic film for a camera lens
+```
+
+### Blender渲染的威尼斯雨夜运河模型对比
+
+[@mizugame_22](https://x.com/mizugame_22/status/2126657872981549292) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126657872981549292/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2126657872981549292?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Gemini 4 の Carbon と Neon を比べたくて、同じ1行で雨のヴェネツィアを Blender で作らせました。
+
+頼んだ1行はこれです。
+「街灯の灯る雨の夜の、ヴェネツィアの細い運河を、写真と見まがうほど写実的に。」
+
+上が Gemini 4 Carbon（High）、下が Gemini 4 Neon（XHigh）。どちらも Antigravity から Blender を動かして、描いては見て直すのを18回ずつくり返しています。
+
+どちらが写真に見えますか。
+
+Same one-line prompt, two Geminis: Gemini 4 Carbon (top) vs Gemini 4 Neon (bottom). A rainy night canal in Venice, built and rendered in Blender.
+
+外から取った素材は CC0（Poly Haven）だけ。雨の音は合成です。
+全部 Blender（@Blender）。Gemini 4 Carbon と Gemini 4 Neon で作りました。
 ```
 
 <a id="showcase"></a>
