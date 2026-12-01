@@ -2,11 +2,11 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-92 Gemini 4 Carbon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Carbon on SandBase Lab. New to prompting Carbon? Start with the [prompt guide](prompt-guide.md).
+97 Gemini 4 Carbon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Carbon on SandBase Lab. New to prompting Carbon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (7)
+- [3D scenes](#3d-scene) (8)
 - [Motion graphics](#motion-graphics) (13)
 - [Games](#game) (3)
 - [Product UI](#ui-demo) (3)
@@ -14,7 +14,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Charts & diagrams](#data-viz) (1)
 - [Explainers](#explainer) (2)
 - [Anime](#anime) (1)
-- [Tests & comparisons](#comparison) (58)
+- [Tests & comparisons](#comparison) (62)
 - [Model showcases](#showcase) (3)
 
 <a id="3d-scene"></a>
@@ -154,6 +154,34 @@ Godot 4.7.2（Forward+）、手元のMacで1080pリアルタイム描画。地�
 コード：Gemini 4 Carbon
 エンジン：Godot 4.7
 ナレーション・音楽：ElevenLabs
+```
+
+### Porsche 911 GT3 engine teardown in Blender
+
+[@Motion_Viz](https://x.com/Motion_Viz/status/2127393962034119006) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127393962034119006/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127393962034119006?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+built a 1,232-part Porsche 911 GT3 4.0L flat-6 teardown in Blender 5.3 using Gemini 4 Neon.
+
+here is what most people get wrong with AI 3D:
+
+they write prompts like requests.
+i write prompts like engineering specs.
+
+request:
+"make a detailed Porsche GT3 engine teardown in Blender"
+
+spec:
+-> 5 modular .blend assemblies on one shared millimeter contract
+-> 102mm bore x 81.5mm stroke, 24mm bank stagger, 138mm titanium H-beam con-rods, 120 deg boxer slider-crank kinematics
+-> vertically split crankcase, 24 helical valve springs, dual roller timing chains, 6 ITBs with brass butterflies, twin carbon plenums, heat-tinted 3-into-1 titanium headers
+-> explode every layer on its real assembly axis across 720 frames (alabaster cyclorama, 58mm AgX lighting)
+
+vague prompts get grey boxes. real specs get 1,232 moving parts.
+
+like + reply "GT3" and i will send you the full Blender 5.3 prompt + workflow.
+
+(must be following so i can DM it)
 ```
 
 <a id="motion-graphics"></a>
@@ -1611,6 +1639,70 @@ Same one-line prompt, two Geminis: Gemini 4 Carbon (top) vs Gemini 4 Neon (botto
 
 外から取った素材は CC0（Poly Haven）だけ。雨の音は合成です。
 全部 Blender（@Blender）。Gemini 4 Carbon と Gemini 4 Neon で作りました。
+```
+
+### Claymation snowball fight comparison between two AI models
+
+[@JamesMalsawm](https://x.com/JamesMalsawm/status/2126866237133087029) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126866237133087029/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2126866237133087029?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Gemini 4 Carbon vs. GPT-6.2 Astra
+
+one prompt: a snowball fight that plays itself, in claymation.
+
+Neon - $4.82
+GPT-6.2 Astra - $8.05
+
+Which one did it best?
+```
+
+### Fox rider animation compared across four models
+
+[@srikanthvaluri](https://x.com/srikanthvaluri/status/2127258575152251352) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127258575152251352/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127258575152251352?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Same animated side view of a "Fox Rider in a Forest" code prompt tested across 4 models.
+
+Gemini 4 Carbon
+Fable 5.2
+GPT-6.2 Astra
+Gemini 4 Helium(In arena under the name of carbon)
+```
+
+### Carbon versus Hydrogen building 3D pinball in Three.js
+
+[@selcamx](https://x.com/selcamx/status/2127562400023146821) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127562400023146821/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127562400023146821?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+gemini 4 carbon doubles in price tomorrow (dec 1), so i gave carbon and hydrogen the exact same 1-shot three.js prompt: working 3d pinball with auto-flippers
+
+gemini 4 carbon: 10m 55s ($1.41)
+gemini 4 hydrogen: 1m 59s ($0.25)
+
+carbon built a full multiball cabinet and hit a 5x combo by frame 75
+```
+
+### Claude Opus vs Gemini Carbon water physics simulation
+
+[@askKlaus](https://x.com/askKlaus/status/2127793513420951788) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127793513420951788/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127793513420951788?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Opus 5.5(max) vs Gemini Carbon(high)
+
+i gave them the same prompt 
+
+"build a single-file html page with three.js: a glass tank of water with waves, reflections and light caustics on the floor. a metal ball drops in, splashes, ripples spread, and it bobs on the surface. add sliders for wave height and water clarity. no external assets."
+
+i wanted to see how they both dealt with water physics
+
+- Opus 5.5 took about 48mins and costed $13.54
+- Gemini Carbon took about 27 mins and costed abourt $4.7
+
+i think carbon got it much more closely to how water would move when a ball is dropped into 
+
+and it absolutely smased the light refraction
+
+which one do you prefer?
 ```
 
 <a id="showcase"></a>

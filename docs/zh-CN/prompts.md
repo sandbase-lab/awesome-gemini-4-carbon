@@ -2,11 +2,11 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 92 条 Gemini 4 Carbon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Carbon 一键 **复刻**。第一次写 Carbon 提示词？先看 [提示词写法](prompt-guide.md)。
+共 97 条 Gemini 4 Carbon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Carbon 一键 **复刻**。第一次写 Carbon 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (7)
+- [3D 场景](#3d-scene) (8)
 - [动效](#motion-graphics) (13)
 - [游戏](#game) (3)
 - [产品界面](#ui-demo) (3)
@@ -14,7 +14,7 @@
 - [图表图解](#data-viz) (1)
 - [讲解](#explainer) (2)
 - [动画](#anime) (1)
-- [测试对比](#comparison) (58)
+- [测试对比](#comparison) (62)
 - [模型展示](#showcase) (3)
 
 <a id="3d-scene"></a>
@@ -154,6 +154,34 @@ Godot 4.7.2（Forward+）、手元のMacで1080pリアルタイム描画。地�
 コード：Gemini 4 Carbon
 エンジン：Godot 4.7
 ナレーション・音楽：ElevenLabs
+```
+
+### Blender 中保时捷 911 GT3 发动机拆解动画
+
+[@Motion_Viz](https://x.com/Motion_Viz/status/2127393962034119006) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127393962034119006/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127393962034119006?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+built a 1,232-part Porsche 911 GT3 4.0L flat-6 teardown in Blender 5.3 using Gemini 4 Neon.
+
+here is what most people get wrong with AI 3D:
+
+they write prompts like requests.
+i write prompts like engineering specs.
+
+request:
+"make a detailed Porsche GT3 engine teardown in Blender"
+
+spec:
+-> 5 modular .blend assemblies on one shared millimeter contract
+-> 102mm bore x 81.5mm stroke, 24mm bank stagger, 138mm titanium H-beam con-rods, 120 deg boxer slider-crank kinematics
+-> vertically split crankcase, 24 helical valve springs, dual roller timing chains, 6 ITBs with brass butterflies, twin carbon plenums, heat-tinted 3-into-1 titanium headers
+-> explode every layer on its real assembly axis across 720 frames (alabaster cyclorama, 58mm AgX lighting)
+
+vague prompts get grey boxes. real specs get 1,232 moving parts.
+
+like + reply "GT3" and i will send you the full Blender 5.3 prompt + workflow.
+
+(must be following so i can DM it)
 ```
 
 <a id="motion-graphics"></a>
@@ -1611,6 +1639,70 @@ Same one-line prompt, two Geminis: Gemini 4 Carbon (top) vs Gemini 4 Neon (botto
 
 外から取った素材は CC0（Poly Haven）だけ。雨の音は合成です。
 全部 Blender（@Blender）。Gemini 4 Carbon と Gemini 4 Neon で作りました。
+```
+
+### 两款 AI 模型的黏土动画打雪仗对比
+
+[@JamesMalsawm](https://x.com/JamesMalsawm/status/2126866237133087029) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126866237133087029/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2126866237133087029?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Gemini 4 Carbon vs. GPT-6.2 Astra
+
+one prompt: a snowball fight that plays itself, in claymation.
+
+Neon - $4.82
+GPT-6.2 Astra - $8.05
+
+Which one did it best?
+```
+
+### 四款模型生成森林骑狐动画对比
+
+[@srikanthvaluri](https://x.com/srikanthvaluri/status/2127258575152251352) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127258575152251352/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127258575152251352?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Same animated side view of a "Fox Rider in a Forest" code prompt tested across 4 models.
+
+Gemini 4 Carbon
+Fable 5.2
+GPT-6.2 Astra
+Gemini 4 Helium(In arena under the name of carbon)
+```
+
+### Carbon 与 Hydrogen 生成 3D 弹珠台对比
+
+[@selcamx](https://x.com/selcamx/status/2127562400023146821) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127562400023146821/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127562400023146821?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+gemini 4 carbon doubles in price tomorrow (dec 1), so i gave carbon and hydrogen the exact same 1-shot three.js prompt: working 3d pinball with auto-flippers
+
+gemini 4 carbon: 10m 55s ($1.41)
+gemini 4 hydrogen: 1m 59s ($0.25)
+
+carbon built a full multiball cabinet and hit a 5x combo by frame 75
+```
+
+### Claude Opus 对比 Gemini Carbon 水体物理模拟
+
+[@askKlaus](https://x.com/askKlaus/status/2127793513420951788) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127793513420951788/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127793513420951788?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Opus 5.5(max) vs Gemini Carbon(high)
+
+i gave them the same prompt 
+
+"build a single-file html page with three.js: a glass tank of water with waves, reflections and light caustics on the floor. a metal ball drops in, splashes, ripples spread, and it bobs on the surface. add sliders for wave height and water clarity. no external assets."
+
+i wanted to see how they both dealt with water physics
+
+- Opus 5.5 took about 48mins and costed $13.54
+- Gemini Carbon took about 27 mins and costed abourt $4.7
+
+i think carbon got it much more closely to how water would move when a ball is dropped into 
+
+and it absolutely smased the light refraction
+
+which one do you prefer?
 ```
 
 <a id="showcase"></a>
