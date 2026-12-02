@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-97 Gemini 4 Carbon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Carbon on SandBase Lab. New to prompting Carbon? Start with the [prompt guide](prompt-guide.md).
+98 Gemini 4 Carbon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Carbon on SandBase Lab. New to prompting Carbon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -14,7 +14,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Charts & diagrams](#data-viz) (1)
 - [Explainers](#explainer) (2)
 - [Anime](#anime) (1)
-- [Tests & comparisons](#comparison) (62)
+- [Tests & comparisons](#comparison) (63)
 - [Model showcases](#showcase) (3)
 
 <a id="3d-scene"></a>
@@ -1703,6 +1703,18 @@ i think carbon got it much more closely to how water would move when a ball is d
 and it absolutely smased the light refraction
 
 which one do you prefer?
+```
+
+### A red car on a ferry in Three.js
+
+[@kaji0x](https://x.com/kaji0x/status/2128163524979405177) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128163524979405177/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128163524979405177?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+I gave Claude Opus 5.5, Gemini 4 Carbon and GPT-6.2 Astra the same Three.js prompt: put a red car on a ferry, then open the floodgate.
+
+I think water comparisons are the most revealing because water is so difficult to animate.
+
+Which one did the best, in your opinion?
 ```
 
 <a id="showcase"></a>

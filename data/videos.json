@@ -6880,6 +6880,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127258575152251352"
  },
  {
+  "id": "2127275826815074472",
+  "title": "Parametric steel warehouse configurator in Rhino 8",
+  "title_zh": "Rhino 8 中的参数化钢结构仓库生成器",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Rodrigo_Medina",
+   "name": "Rodrigo Medina"
+  },
+  "postUrl": "https://x.com/Rodrigo_Medina/status/2127275826815074472",
+  "createdAt": "2026-11-30T05:37:34.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127275826815074472/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127275826815074472/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127275826815074472"
+ },
+ {
   "id": "2127332312241332456",
   "title": "Overview and benchmark comparison of Gemini 4 models",
   "title_zh": "Gemini 4 全系列模型解析与基准对比",
@@ -7045,6 +7063,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127794856827220345"
  },
  {
+  "id": "2127832225362411968",
+  "title": "Comparing exclamation mark usage across nine AI models",
+  "title_zh": "九款AI模型感叹号使用频率对比测试",
+  "category": "comparison",
+  "author": {
+   "handle": "Haoquan03",
+   "name": "Haoquan Zhang"
+  },
+  "postUrl": "https://x.com/Haoquan03/status/2127832225362411968",
+  "createdAt": "2026-12-01T18:28:30.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127832225362411968/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127832225362411968/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127832225362411968"
+ },
+ {
   "id": "2127860379288006787",
   "title": "Multi-agent hedge fund workflow with Gemini models",
   "title_zh": "基于 Gemini 的多智能体量化交易工作流",
@@ -7061,5 +7097,96 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127860379288006787/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127860379288006787"
+ },
+ {
+  "id": "2127897665849671806",
+  "title": "A browser game built with Three.js",
+  "title_zh": "使用 Three.js 开发的浏览器游戏",
+  "category": "game",
+  "author": {
+   "handle": "mattwatkajtys",
+   "name": "Matt"
+  },
+  "postUrl": "https://x.com/mattwatkajtys/status/2127897665849671806",
+  "createdAt": "2026-12-01T22:48:32.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127897665849671806/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127897665849671806/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127897665849671806"
+ },
+ {
+  "id": "2128047518546059765",
+  "title": "A 3D skateboarding street scene in Three.js",
+  "title_zh": "Three.js构建的3D滑板街景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "evanpunk2077",
+   "name": "赛博画师阿凡（谷孝子版）"
+  },
+  "postUrl": "https://x.com/evanpunk2077/status/2128047518546059765",
+  "createdAt": "2026-12-02T08:44:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128047518546059765/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128047518546059765/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128047518546059765"
+ },
+ {
+  "id": "2128068409006965127",
+  "title": "Multi-agent autonomous development workflow in Antigravity",
+  "title_zh": "在Antigravity中使用三模型协同自主开发",
+  "category": "explainer",
+  "author": {
+   "handle": "ai_hakase_",
+   "name": "ハカセ アイ(Ai-Hakase)🐾生成AI・ComfyUI"
+  },
+  "postUrl": "https://x.com/ai_hakase_/status/2128068409006965127",
+  "createdAt": "2026-12-02T10:07:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128068409006965127/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128068409006965127/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128068409006965127"
+ },
+ {
+  "id": "2128071889562026349",
+  "title": "Comparing 3D raccoon models built in Blender",
+  "title_zh": "在Blender中对比两款模型生成的3D浣熊",
+  "category": "comparison",
+  "author": {
+   "handle": "kyzoroX",
+   "name": "KyzoroX"
+  },
+  "postUrl": "https://x.com/kyzoroX/status/2128071889562026349",
+  "createdAt": "2026-12-02T10:20:50.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128071889562026349/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128071889562026349/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128071889562026349"
+ },
+ {
+  "id": "2128163524979405177",
+  "title": "A red car on a ferry in Three.js",
+  "title_zh": "Three.js中的渡轮与红车场景模拟",
+  "category": "comparison",
+  "author": {
+   "handle": "kaji0x",
+   "name": "Kaji"
+  },
+  "postUrl": "https://x.com/kaji0x/status/2128163524979405177",
+  "createdAt": "2026-12-02T16:24:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128163524979405177/video.mp4",
+  "promptShared": true,
+  "promptText": "I gave Claude Opus 5.5, Gemini 4 Carbon and GPT-6.2 Astra the same Three.js prompt: put a red car on a ferry, then open the floodgate.\n\nI think water comparisons are the most revealing because water is so difficult to animate.\n\nWhich one did the best, in your opinion?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128163524979405177/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128163524979405177"
  }
 ]
