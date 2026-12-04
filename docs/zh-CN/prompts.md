@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 98 条 Gemini 4 Carbon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Carbon 一键 **复刻**。第一次写 Carbon 提示词？先看 [提示词写法](prompt-guide.md)。
+共 100 条 Gemini 4 Carbon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Carbon 一键 **复刻**。第一次写 Carbon 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -14,7 +14,7 @@
 - [图表图解](#data-viz) (1)
 - [讲解](#explainer) (2)
 - [动画](#anime) (1)
-- [测试对比](#comparison) (63)
+- [测试对比](#comparison) (65)
 - [模型展示](#showcase) (3)
 
 <a id="3d-scene"></a>
@@ -1001,22 +1001,6 @@ My eye picks Carbon. My engineer picks Opus.
 Which one would you put in a plane?
 ```
 
-### 四款模型生成章鱼做早餐的对比
-
-[@kinderlayer](https://x.com/kinderlayer/status/2117622619990093952) · 0:13 · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2117622619990093952/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2117622619990093952?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-this is f*cking adorable. four models, one prompt: an octopus making breakfast with all eight arms.
-
-Gemini 4 Carbon · Gemini 4 Argon · Claude Opus 5.5 · GPT-6 Astra
-
-eight arms, eight jobs - flipping pancakes, pouring coffee, reading the recipe, frying eggs, all at once. and honestly? they all pulled it off. different vibes, different kitchens, same impossible multitask nailed.
-
-I didn’t touch a thing and I’m not scoring them. so it comes down to taste: whose kitchen would you actually eat breakfast in?
-
-Carbon, Argon, Opus or Astra? drop your pick
-```
-
 ### 两款模型生成果冻DVD屏幕保护程序对比
 
 [@0xRhinoX](https://x.com/0xRhinoX/status/2117682945116774562) · 0:25 · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2117682945116774562/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2117682945116774562?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
@@ -1705,6 +1689,69 @@ and it absolutely smased the light refraction
 which one do you prefer?
 ```
 
+### 三款 Gemini 模型构建 3D 水下城镇
+
+[@SKYEVAL_AI](https://x.com/SKYEVAL_AI/status/2128051570063417734) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128051570063417734/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128051570063417734?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+SKYEAVL Showcase: 3D underwater town.
+
+We put three Gemini models in the same 3D environment to see who actually understands spatial logic.
+ 
+Gemini 4 Carbon VS Gemini 4 Neon VS Gemini 4 Hydrogen
+
+Same prompt. 3D underwater town. But who built the best interactive mechanics?
+ 
+We tested them to see if they can generate truly explorable 3D environments. Here is how they performed:
+ 
+Gemini 4 Carbon
+Supported basic keyboard movement and simple navigation.
+
+Time: 625.4s
+
+Tokens: 46922
+ 
+Gemini 4 Neon
+Strong spatial awareness. Allowed full camera rotation and supported swimming mechanics in the deep sea area.
+
+Time: 501.7s
+
+Tokens: 52060
+ 
+Gemini 4 Hydrogen
+The most immersive exploration loop. Successfully implemented E key interactions for deeper engagement.
+
+Time: 243.4s
+
+Tokens: 38137
+ 
+Rendering a 3D model is easy. Making it interactive is the real challenge.
+ 
+Look at the data. Gemini 4 Hydrogen built the most complex mechanics with the shortest time and the lowest token usage. That is a massive generation gap.
+ 
+Watch the side by side Three.js comparison below.
+ 
+Which model wins this round for you?
+ 
+#Gemini #Threejs #3D #WebDev #GameDev
+```
+
+### 四款AI模型生成的暴躁地精角色对比
+
+[@kinderlayer](https://x.com/kinderlayer/status/2128089752263885197) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128089752263885197/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128089752263885197?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+this is f*cking charming - I gave four AIs the same character brief and let them cook: a grumpy old gnome clutching a glowing blue potion, buried in trinkets and worn leather.
+
+Claude Fable 5.2 · GPT-6.2 Astra · Gemini 4 Carbon · Tripo
+
+same description, four completely different gnomes. one came out clean and stylized like a mobile-game hero. one went taller and leaner. one leaned full cartoon. and one went straight concept-art - every wrinkle, strap and ring detailed like a AAA character sheet.
+
+no edits, just the raw output. same words in, four totally different little guys out.
+
+which gnome would you actually put in a game - and which one caught you off guard?
+```
+
 ### Three.js中的渡轮与红车场景模拟
 
 [@kaji0x](https://x.com/kaji0x/status/2128163524979405177) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128163524979405177/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128163524979405177?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
@@ -1715,6 +1762,18 @@ I gave Claude Opus 5.5, Gemini 4 Carbon and GPT-6.2 Astra the same Three.js prom
 I think water comparisons are the most revealing because water is so difficult to animate.
 
 Which one did the best, in your opinion?
+```
+
+### craftBench 三十款模型的我的世界建造评测
+
+[@RapidataAI](https://x.com/RapidataAI/status/2128559635304939738) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128559635304939738/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128559635304939738?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Introducing craftBench: 2M human judgments for 30 models on 100 building prompts, for Minecraft. The model writes code that places the blocks. We film every build from outside and inside, and people vote blind.
+
+#1: Gemini 4 Neon, just ahead of Gemini 4 Carbon & Argon. Congrats :) 🔥
+
+All evaluated dimensions, judgements, prompts and outputs on http://benchmark.ai/llm-to-minecraft
 ```
 
 <a id="showcase"></a>

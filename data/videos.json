@@ -1902,25 +1902,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2117363216036536424"
  },
  {
-  "id": "2117622619990093952",
-  "title": "Octopus making breakfast comparison across four models",
-  "title_zh": "四款模型生成章鱼做早餐的对比",
-  "category": "comparison",
-  "author": {
-   "handle": "kinderlayer",
-   "name": "Kinder"
-  },
-  "postUrl": "https://x.com/kinderlayer/status/2117622619990093952",
-  "createdAt": "2026-11-03T14:19:10.000Z",
-  "durationMs": 12800,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2117622619990093952/video.mp4",
-  "promptShared": true,
-  "promptText": "this is f*cking adorable. four models, one prompt: an octopus making breakfast with all eight arms.\n\nGemini 4 Carbon · Gemini 4 Argon · Claude Opus 5.5 · GPT-6 Astra\n\neight arms, eight jobs - flipping pancakes, pouring coffee, reading the recipe, frying eggs, all at once. and honestly? they all pulled it off. different vibes, different kitchens, same impossible multitask nailed.\n\nI didn’t touch a thing and I’m not scoring them. so it comes down to taste: whose kitchen would you actually eat breakfast in?\n\nCarbon, Argon, Opus or Astra? drop your pick",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2117622619990093952/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2117622619990093952"
- },
- {
   "id": "2117624981521592790",
   "title": "Code-generated video by Gemini 4 Carbon",
   "title_zh": "Gemini 4 Carbon 纯代码生成的视频",
@@ -7135,6 +7116,25 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128047518546059765"
  },
  {
+  "id": "2128051570063417734",
+  "title": "Three Gemini models building a 3D underwater town",
+  "title_zh": "三款 Gemini 模型构建 3D 水下城镇",
+  "category": "comparison",
+  "author": {
+   "handle": "SKYEVAL_AI",
+   "name": "SKYEVAL"
+  },
+  "postUrl": "https://x.com/SKYEVAL_AI/status/2128051570063417734",
+  "createdAt": "2026-12-02T09:00:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128051570063417734/video.mp4",
+  "promptShared": true,
+  "promptText": "SKYEAVL Showcase: 3D underwater town.\n\nWe put three Gemini models in the same 3D environment to see who actually understands spatial logic.\n \nGemini 4 Carbon VS Gemini 4 Neon VS Gemini 4 Hydrogen\n\nSame prompt. 3D underwater town. But who built the best interactive mechanics?\n \nWe tested them to see if they can generate truly explorable 3D environments. Here is how they performed:\n \nGemini 4 Carbon\nSupported basic keyboard movement and simple navigation.\n\nTime: 625.4s\n\nTokens: 46922\n \nGemini 4 Neon\nStrong spatial awareness. Allowed full camera rotation and supported swimming mechanics in the deep sea area.\n\nTime: 501.7s\n\nTokens: 52060\n \nGemini 4 Hydrogen\nThe most immersive exploration loop. Successfully implemented E key interactions for deeper engagement.\n\nTime: 243.4s\n\nTokens: 38137\n \nRendering a 3D model is easy. Making it interactive is the real challenge.\n \nLook at the data. Gemini 4 Hydrogen built the most complex mechanics with the shortest time and the lowest token usage. That is a massive generation gap.\n \nWatch the side by side Three.js comparison below.\n \nWhich model wins this round for you?\n \n#Gemini #Threejs #3D #WebDev #GameDev",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128051570063417734/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128051570063417734"
+ },
+ {
   "id": "2128068409006965127",
   "title": "Multi-agent autonomous development workflow in Antigravity",
   "title_zh": "在Antigravity中使用三模型协同自主开发",
@@ -7171,6 +7171,25 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128071889562026349"
  },
  {
+  "id": "2128089752263885197",
+  "title": "Four AI interpretations of a grumpy old gnome",
+  "title_zh": "四款AI模型生成的暴躁地精角色对比",
+  "category": "comparison",
+  "author": {
+   "handle": "kinderlayer",
+   "name": "Kinder"
+  },
+  "postUrl": "https://x.com/kinderlayer/status/2128089752263885197",
+  "createdAt": "2026-12-02T11:31:49.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128089752263885197/video.mp4",
+  "promptShared": true,
+  "promptText": "this is f*cking charming - I gave four AIs the same character brief and let them cook: a grumpy old gnome clutching a glowing blue potion, buried in trinkets and worn leather.\n\nClaude Fable 5.2 · GPT-6.2 Astra · Gemini 4 Carbon · Tripo\n\nsame description, four completely different gnomes. one came out clean and stylized like a mobile-game hero. one went taller and leaner. one leaned full cartoon. and one went straight concept-art - every wrinkle, strap and ring detailed like a AAA character sheet.\n\nno edits, just the raw output. same words in, four totally different little guys out.\n\nwhich gnome would you actually put in a game - and which one caught you off guard?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128089752263885197/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128089752263885197"
+ },
+ {
   "id": "2128163524979405177",
   "title": "A red car on a ferry in Three.js",
   "title_zh": "Three.js中的渡轮与红车场景模拟",
@@ -7188,5 +7207,96 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128163524979405177/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128163524979405177"
+ },
+ {
+  "id": "2128401307325317364",
+  "title": "Side-by-side comparison of Claude and Gemini",
+  "title_zh": "Claude与Gemini生成效果并排对比",
+  "category": "comparison",
+  "author": {
+   "handle": "PowerTokensAI",
+   "name": "PowerTokens"
+  },
+  "postUrl": "https://x.com/PowerTokensAI/status/2128401307325317364",
+  "createdAt": "2026-12-03T08:09:50.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128401307325317364/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128401307325317364/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128401307325317364"
+ },
+ {
+  "id": "2128523785238413677",
+  "title": "Tokyo Shuto Expressway driving game in Three.js",
+  "title_zh": "Three.js 制作的东京首都高驾驶游戏",
+  "category": "game",
+  "author": {
+   "handle": "Rohit_115",
+   "name": "Rohit"
+  },
+  "postUrl": "https://x.com/Rohit_115/status/2128523785238413677",
+  "createdAt": "2026-12-03T16:16:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128523785238413677/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128523785238413677/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128523785238413677"
+ },
+ {
+  "id": "2128533134178480452",
+  "title": "Gemini 4 Carbon and Opus 5.5 video comparison",
+  "title_zh": "Gemini 4 Carbon与Opus 5.5视频生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "CryptoWithunter",
+   "name": "Hunter"
+  },
+  "postUrl": "https://x.com/CryptoWithunter/status/2128533134178480452",
+  "createdAt": "2026-12-03T16:53:40.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128533134178480452/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128533134178480452/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128533134178480452"
+ },
+ {
+  "id": "2128559635304939738",
+  "title": "Minecraft building benchmark comparing thirty models",
+  "title_zh": "craftBench 三十款模型的我的世界建造评测",
+  "category": "comparison",
+  "author": {
+   "handle": "RapidataAI",
+   "name": "Rapidata"
+  },
+  "postUrl": "https://x.com/RapidataAI/status/2128559635304939738",
+  "createdAt": "2026-12-03T18:38:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128559635304939738/video.mp4",
+  "promptShared": true,
+  "promptText": "Introducing craftBench: 2M human judgments for 30 models on 100 building prompts, for Minecraft. The model writes code that places the blocks. We film every build from outside and inside, and people vote blind.\n\n#1: Gemini 4 Neon, just ahead of Gemini 4 Carbon & Argon. Congrats :) 🔥\n\nAll evaluated dimensions, judgements, prompts and outputs on http://benchmark.ai/llm-to-minecraft",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128559635304939738/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128559635304939738"
+ },
+ {
+  "id": "2128561980344549830",
+  "title": "Reverse engineering workflow in Antigravity",
+  "title_zh": "Antigravity中的逆向工程工作流",
+  "category": "explainer",
+  "author": {
+   "handle": "ArchiveExplorer",
+   "name": "Archive"
+  },
+  "postUrl": "https://x.com/ArchiveExplorer/status/2128561980344549830",
+  "createdAt": "2026-12-03T18:48:17.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128561980344549830/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128561980344549830/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128561980344549830"
  }
 ]

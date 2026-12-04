@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-98 Gemini 4 Carbon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Carbon on SandBase Lab. New to prompting Carbon? Start with the [prompt guide](prompt-guide.md).
+100 Gemini 4 Carbon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Carbon on SandBase Lab. New to prompting Carbon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -14,7 +14,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Charts & diagrams](#data-viz) (1)
 - [Explainers](#explainer) (2)
 - [Anime](#anime) (1)
-- [Tests & comparisons](#comparison) (63)
+- [Tests & comparisons](#comparison) (65)
 - [Model showcases](#showcase) (3)
 
 <a id="3d-scene"></a>
@@ -1001,22 +1001,6 @@ My eye picks Carbon. My engineer picks Opus.
 Which one would you put in a plane?
 ```
 
-### Octopus making breakfast comparison across four models
-
-[@kinderlayer](https://x.com/kinderlayer/status/2117622619990093952) · 0:13 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2117622619990093952/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2117622619990093952?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-this is f*cking adorable. four models, one prompt: an octopus making breakfast with all eight arms.
-
-Gemini 4 Carbon · Gemini 4 Argon · Claude Opus 5.5 · GPT-6 Astra
-
-eight arms, eight jobs - flipping pancakes, pouring coffee, reading the recipe, frying eggs, all at once. and honestly? they all pulled it off. different vibes, different kitchens, same impossible multitask nailed.
-
-I didn’t touch a thing and I’m not scoring them. so it comes down to taste: whose kitchen would you actually eat breakfast in?
-
-Carbon, Argon, Opus or Astra? drop your pick
-```
-
 ### Jelly DVD screensaver comparison between two models
 
 [@0xRhinoX](https://x.com/0xRhinoX/status/2117682945116774562) · 0:25 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2117682945116774562/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2117682945116774562?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
@@ -1705,6 +1689,69 @@ and it absolutely smased the light refraction
 which one do you prefer?
 ```
 
+### Three Gemini models building a 3D underwater town
+
+[@SKYEVAL_AI](https://x.com/SKYEVAL_AI/status/2128051570063417734) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128051570063417734/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128051570063417734?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+SKYEAVL Showcase: 3D underwater town.
+
+We put three Gemini models in the same 3D environment to see who actually understands spatial logic.
+ 
+Gemini 4 Carbon VS Gemini 4 Neon VS Gemini 4 Hydrogen
+
+Same prompt. 3D underwater town. But who built the best interactive mechanics?
+ 
+We tested them to see if they can generate truly explorable 3D environments. Here is how they performed:
+ 
+Gemini 4 Carbon
+Supported basic keyboard movement and simple navigation.
+
+Time: 625.4s
+
+Tokens: 46922
+ 
+Gemini 4 Neon
+Strong spatial awareness. Allowed full camera rotation and supported swimming mechanics in the deep sea area.
+
+Time: 501.7s
+
+Tokens: 52060
+ 
+Gemini 4 Hydrogen
+The most immersive exploration loop. Successfully implemented E key interactions for deeper engagement.
+
+Time: 243.4s
+
+Tokens: 38137
+ 
+Rendering a 3D model is easy. Making it interactive is the real challenge.
+ 
+Look at the data. Gemini 4 Hydrogen built the most complex mechanics with the shortest time and the lowest token usage. That is a massive generation gap.
+ 
+Watch the side by side Three.js comparison below.
+ 
+Which model wins this round for you?
+ 
+#Gemini #Threejs #3D #WebDev #GameDev
+```
+
+### Four AI interpretations of a grumpy old gnome
+
+[@kinderlayer](https://x.com/kinderlayer/status/2128089752263885197) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128089752263885197/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128089752263885197?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+this is f*cking charming - I gave four AIs the same character brief and let them cook: a grumpy old gnome clutching a glowing blue potion, buried in trinkets and worn leather.
+
+Claude Fable 5.2 · GPT-6.2 Astra · Gemini 4 Carbon · Tripo
+
+same description, four completely different gnomes. one came out clean and stylized like a mobile-game hero. one went taller and leaner. one leaned full cartoon. and one went straight concept-art - every wrinkle, strap and ring detailed like a AAA character sheet.
+
+no edits, just the raw output. same words in, four totally different little guys out.
+
+which gnome would you actually put in a game - and which one caught you off guard?
+```
+
 ### A red car on a ferry in Three.js
 
 [@kaji0x](https://x.com/kaji0x/status/2128163524979405177) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128163524979405177/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128163524979405177?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
@@ -1715,6 +1762,18 @@ I gave Claude Opus 5.5, Gemini 4 Carbon and GPT-6.2 Astra the same Three.js prom
 I think water comparisons are the most revealing because water is so difficult to animate.
 
 Which one did the best, in your opinion?
+```
+
+### Minecraft building benchmark comparing thirty models
+
+[@RapidataAI](https://x.com/RapidataAI/status/2128559635304939738) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128559635304939738/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128559635304939738?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Introducing craftBench: 2M human judgments for 30 models on 100 building prompts, for Minecraft. The model writes code that places the blocks. We film every build from outside and inside, and people vote blind.
+
+#1: Gemini 4 Neon, just ahead of Gemini 4 Carbon & Argon. Congrats :) 🔥
+
+All evaluated dimensions, judgements, prompts and outputs on http://benchmark.ai/llm-to-minecraft
 ```
 
 <a id="showcase"></a>
