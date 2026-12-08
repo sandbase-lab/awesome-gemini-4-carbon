@@ -72,25 +72,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2112906929253282038"
  },
  {
-  "id": "2112909613788230013",
-  "title": "Thirty-second professional motion graphics animation",
-  "title_zh": "30秒专业动态图形动画",
-  "category": "showcase",
-  "author": {
-   "handle": "Genysis_Ai_26",
-   "name": "Genysis AI"
-  },
-  "postUrl": "https://x.com/Genysis_Ai_26/status/2112909613788230013",
-  "createdAt": "2026-10-21T14:11:22.000Z",
-  "durationMs": 73258,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2112909613788230013/video.mp4",
-  "promptShared": true,
-  "promptText": "GEMINI 4 CARBON \n\nPrompt: Create a professional motion graphics 30 seconds.\n\nAnd honestly it's crazy good just needs little more promoting and definitely it can reach opus 5.5 level.\n\nSo yeah, it can dethrone opus 5.5 considering it's just first checkpoint.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2112909613788230013/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2112909613788230013"
- },
- {
   "id": "2112910206644756745",
   "title": "Voxelbench test comparison between Carbon and Argon",
   "title_zh": "Carbon与Argon在Voxelbench上的对比测试",
@@ -236,25 +217,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2112999200472596959"
  },
  {
-  "id": "2113018068981182659",
-  "title": "Pixel art of a cheetah running",
-  "title_zh": "奔跑猎豹的像素风格动画",
-  "category": "anime",
-  "author": {
-   "handle": "duke_mv",
-   "name": "Devilduke"
-  },
-  "postUrl": "https://x.com/duke_mv/status/2113018068981182659",
-  "createdAt": "2026-10-21T21:22:20.000Z",
-  "durationMs": 15584,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113018068981182659/video.mp4",
-  "promptShared": true,
-  "promptText": "Gemini 4 Carbon - 640x360 pixel art of cheetah running(thats the whole prompt)\n\nThis is the best output I've got with this prompt compared to all the frontier models till now.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113018068981182659/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2113018068981182659"
- },
- {
   "id": "2113184121883435047",
   "title": "Gemini 4 Carbon vs Opus and GPT-6 Astra",
   "title_zh": "Gemini 4 Carbon对比Opus与GPT-6 Astra",
@@ -381,24 +343,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2113308560629145908"
  },
  {
-  "id": "2113320060097814874",
-  "title": "Rube Goldberg marble machine simulator test",
-  "title_zh": "弹珠机器鲁布戈德堡模拟器测试",
-  "category": "showcase",
-  "author": {
-   "handle": "openanysi",
-   "name": "OpenAny"
-  },
-  "postUrl": "https://x.com/openanysi/status/2113320060097814874",
-  "createdAt": "2026-10-22T17:22:20.000Z",
-  "durationMs": 35108,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113320060097814874/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113320060097814874/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2113320060097814874"
- },
- {
   "id": "2113358260933988655",
   "title": "Comparing 3D cow cycling outputs in Three.js",
   "title_zh": "Three.js骑牛自行车模型对比",
@@ -507,25 +451,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113582737802109275/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2113582737802109275"
- },
- {
-  "id": "2113616533939466734",
-  "title": "Pixel art running cheetah model comparison",
-  "title_zh": "奔跑猎豹像素画模型对比",
-  "category": "comparison",
-  "author": {
-   "handle": "duke_mv",
-   "name": "Devilduke"
-  },
-  "postUrl": "https://x.com/duke_mv/status/2113616533939466734",
-  "createdAt": "2026-10-23T13:00:25.000Z",
-  "durationMs": 12133,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113616533939466734/video.mp4",
-  "promptShared": true,
-  "promptText": "Gemini 4 Carbon vs Opus 5.5 vs GPT 6 Astra\n\nIn my opinion Gemini 4 Carbon's output is significantly better than the other two, what do you guys think?\n\nPrompt - 640x360 pixel art of cheetah running\n\nCredits - @HarshithLucky3",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113616533939466734/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2113616533939466734"
  },
  {
   "id": "2113651634618384426",
@@ -1328,24 +1253,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2116198626187706722/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2116198626187706722"
- },
- {
-  "id": "2116225114023059759",
-  "title": "Three.js 3D project generated with Gemini",
-  "title_zh": "使用 Gemini 生成的 Three.js 3D 项目",
-  "category": "3d-scene",
-  "author": {
-   "handle": "ashawv5i",
-   "name": "asha"
-  },
-  "postUrl": "https://x.com/ashawv5i/status/2116225114023059759",
-  "createdAt": "2026-10-30T17:45:59.000Z",
-  "durationMs": 41447,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2116225114023059759/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2116225114023059759/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2116225114023059759"
  },
  {
   "id": "2116271427418804256",
@@ -2774,7 +2681,7 @@
   "durationMs": 15000,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2120200837305884813/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2120200837305884813/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2120200837305884813"
  },
@@ -3779,25 +3686,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2120639142631764046"
  },
  {
-  "id": "2120698249644536114",
-  "title": "Showcase video generated with Gemini 4 Carbon",
-  "title_zh": "使用 Gemini 4 Carbon 生成的展示视频",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "husky__create",
-   "name": "はすきー｜Midjourneyマニア🐺"
-  },
-  "postUrl": "https://x.com/husky__create/status/2120698249644536114",
-  "createdAt": "2026-11-12T02:00:38.000Z",
-  "durationMs": 60000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2120698249644536114/video.mp4",
-  "promptShared": true,
-  "promptText": "Gemini 4 Carbonにも動画を作ってもろた\nAntigravityから簡単な指示を出すだけで完成🐺\n\nプロンプト：\nあなたができるようになったことを、最大限アピールするような動画を見せてください。その動画自体も、あなたができる最強の動画を見せてほしいです。GSAPやThree.jsを使用してリッチなアニメーションにするもよし。Blenderを操作して細部まで作り込まれた３Dアニメーションを作るもよし。 1分。16:9。作った動画はMP4で書き出してください。",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2120698249644536114/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2120698249644536114"
- },
- {
   "id": "2120716006884786498",
   "title": "Solo piano concert film rendered in Three.js",
   "title_zh": "Three.js实时渲染独奏钢琴音乐会影片",
@@ -3851,24 +3739,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2120875191232532716/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2120875191232532716"
- },
- {
-  "id": "2120880639201153268",
-  "title": "Video clip reconstructed as Three.js 3D scene",
-  "title_zh": "利用 Three.js 重构视频为 3D 场景",
-  "category": "3d-scene",
-  "author": {
-   "handle": "kibubble_de",
-   "name": "KI Bubble"
-  },
-  "postUrl": "https://x.com/kibubble_de/status/2120880639201153268",
-  "createdAt": "2026-11-12T14:05:23.000Z",
-  "durationMs": 14144,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2120880639201153268/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2120880639201153268/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2120880639201153268"
  },
  {
   "id": "2120897880487596186",
@@ -3957,7 +3827,7 @@
   "durationMs": 26500,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2120944141559550409/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2120944141559550409/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2120944141559550409"
  },
@@ -4051,24 +3921,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121079696557535597/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121079696557535597"
- },
- {
-  "id": "2121118111613305174",
-  "title": "Four model comparison generating splashing whales",
-  "title_zh": "四款模型生成水花飞溅鲸鱼的对比",
-  "category": "comparison",
-  "author": {
-   "handle": "Offloop",
-   "name": "Offloop"
-  },
-  "postUrl": "https://x.com/Offloop/status/2121118111613305174",
-  "createdAt": "2026-11-13T05:49:00.000Z",
-  "durationMs": 12000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121118111613305174/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121118111613305174/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121118111613305174"
  },
  {
   "id": "2121129353128161297",
@@ -4489,25 +4341,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121816533085380697"
  },
  {
-  "id": "2121838448940286326",
-  "title": "Pelican riding a bicycle across nine models",
-  "title_zh": "九款大模型生成鹈鹕骑自行车SVG动画对比",
-  "category": "comparison",
-  "author": {
-   "handle": "Emproof31825",
-   "name": "硅基生命回忆录"
-  },
-  "postUrl": "https://x.com/Emproof31825/status/2121838448940286326",
-  "createdAt": "2026-11-15T05:31:22.000Z",
-  "durationMs": 247075,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2121838448940286326/video.mp4",
-  "promptShared": true,
-  "promptText": "同一个提示词，9 个顶级大模型同台手搓「鹈鹕骑自行车」2D SVG 动画！🚲🦩 不吹不黑，全是本地 CLI 实跑数据👇\n\n⚡ 速度之王：Grok 4.7 (low-fast) 只用 32.2 秒 交卷（162行），Opus 5.5 74.8 秒紧随其后；\n 🎨 体量卷王：Gemini 4 Argon 直接干出 950 行（双腿+翅膀逆向运动学 IK + 5层视差 + 变速按铃）；Gemini 4 Carbon 也写了 829 行；\n 🖥️ 全栈装修王：阿里新出的 Qwen 4-Max-Preview 写了 633 行，直接给你整了个带毛玻璃导航和 HUD 仪表盘的小应用（而且我实测它逻辑推理比 Qwen 3.8 快了 3.75 倍，写 Python 并发缓存一次跑通单测！）；\n 📰 极简海报派：GPT-6-Astra（330行）走莫兰迪绿画报风，克制又高级。\n\n👉 评论区投票：你觉得 9 宫格里哪只鹈鹕骑得最像真的？扣编号我把测试详情发你！\n\n#AI大模型 #千问4 #Qwen4 #GPT6 #ClaudeOpus #Gemini4 #程序员 #AI编程 #前端动画 #科技测评",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2121838448940286326/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121838448940286326"
- },
- {
   "id": "2121864995411829167",
   "title": "Gameplay snippets from a 3D adventure game",
   "title_zh": "3D点击冒险游戏实机画面展示",
@@ -4597,25 +4430,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2121897847020806350/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121897847020806350"
- },
- {
-  "id": "2121977175612219870",
-  "title": "Lava flow comparison in Three.js across models",
-  "title_zh": "多模型 Three.js 熔岩流动效果对比",
-  "category": "comparison",
-  "author": {
-   "handle": "teddyaisi",
-   "name": "Teddy"
-  },
-  "postUrl": "https://x.com/teddyaisi/status/2121977175612219870",
-  "createdAt": "2026-11-15T14:42:37.000Z",
-  "durationMs": 20000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2121977175612219870/video.mp4",
-  "promptShared": true,
-  "promptText": "Gemini 4 Carbon vs Gemini 4 Argon vs Gemini 4 Hydrogen\n\nThe Three.js task: thick lava swells, splits its dark crust and folds down rock steps in a violet basalt gorge at twilight. \n\nWhich version best conveys the lava’s weight as it bulges and spills over each ledge? 👇",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2121977175612219870/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121977175612219870"
  },
  {
   "id": "2121990607669539213",
@@ -4980,25 +4794,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2122539867381154093/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2122539867381154093"
- },
- {
-  "id": "2122544449968373997",
-  "title": "Four model comparison of Three.js humpback whale breach",
-  "title_zh": "四款模型生成Three.js座头鲸跃水对比",
-  "category": "comparison",
-  "author": {
-   "handle": "teddyaisi",
-   "name": "Teddy"
-  },
-  "postUrl": "https://x.com/teddyaisi/status/2122544449968373997",
-  "createdAt": "2026-11-17T04:16:46.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2122544449968373997/video.mp4",
-  "promptShared": true,
-  "promptText": "Claude Fable 5.2 vs Gemini 4 Carbon vs GPT-6-Astra vs Gemini 4 Hydrogen\n\nSame prompt. Build a 20-second Three.js humpback whale breach off Icelandic basalt stacks, from bursting out of the swell and rolling mid-air to a broadside slam and final tail lift.\n\nClaude Fable 5.2 (Top left): $19.07 · 71m29s · xhigh\nGemini 4 Carbon (Top right): $13.11 · 163m18s · high\nGPT-6-Astra (Bottom left): $11.10 · 72m45s · xhigh\nGemini 4 Hydrogen (Bottom right): $4.27 · 37m27s · xhigh\n\nFable 5.2 runs 4.5x Hydrogen's API spend for better lighting and a cleaner final beat. \n\nWhich one would you actually pay for?👇",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2122544449968373997/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2122544449968373997"
  },
  {
   "id": "2122618784355942870",
@@ -5729,25 +5524,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2123355350338343007"
  },
  {
-  "id": "2123367292042203600",
-  "title": "Motion graphics concept short film by Gemini Neon",
-  "title_zh": "由Gemini Neon生成的动态图形概念短片",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "walter201230pro",
-   "name": "水哥"
-  },
-  "postUrl": "https://x.com/walter201230pro/status/2123367292042203600",
-  "createdAt": "2026-11-19T10:46:27.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2123367292042203600/video.mp4",
-  "promptShared": true,
-  "promptText": "谷歌疯了，发模型的速度快的惊人。\n\n一度怀疑这发布的是大模型吗？发布大模型的节奏是这样的？  \n\n总体体验下来，neno 很不错，速度快，不像 carbon 那么龟速，干活质量也可以，达到了综合平衡，主要还有就是量足，感觉怎么用都用不完。推荐。  \n\n下面这个视频也是 neno 一键出的，也把提示词给到大家，后面新模型出来了，想看这个模型的视频能力怎么样，直接可以用这句提示词测试。  \n\n提示词：请从零创作并导出一部约 20 秒的 16:9（1920×1080，60fps）Motion Graphics 概念短片，主题围绕你作为「Gemini 4  Neon」的视觉与动效表达力，具体创意、分镜和音乐编排由你自主导演。",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2123367292042203600/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2123367292042203600"
- },
- {
   "id": "2123375881443782819",
   "title": "Pelican riding a bike in Three.js",
   "title_zh": "在Three.js中制作鹈鹕骑自行车",
@@ -5838,24 +5614,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2123589026145821041/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2123589026145821041"
- },
- {
-  "id": "2123666064697708794",
-  "title": "Black hole geodesic visualization coded by Gemini Carbon",
-  "title_zh": "由Gemini Carbon编程实现的黑洞测地线可视化",
-  "category": "3d-scene",
-  "author": {
-   "handle": "Boris_web",
-   "name": "Boris"
-  },
-  "postUrl": "https://x.com/Boris_web/status/2123666064697708794",
-  "createdAt": "2026-11-20T06:33:40.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2123666064697708794/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2123666064697708794/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2123666064697708794"
  },
  {
   "id": "2123687539642933402",
@@ -6059,24 +5817,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2124835361591263335"
  },
  {
-  "id": "2125137914568864145",
-  "title": "AI generated video content with custom voiceover",
-  "title_zh": "带有自定义画外音的AI生成视频内容",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "LoPassFilter28",
-   "name": "Mella"
-  },
-  "postUrl": "https://x.com/LoPassFilter28/status/2125137914568864145",
-  "createdAt": "2026-11-24T08:02:16.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2125137914568864145/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2125137914568864145/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2125137914568864145"
- },
- {
   "id": "2125148076339794011",
   "title": "Sci-fi game demo comparing AI models",
   "title_zh": "科幻游戏原型开发效果对比",
@@ -6131,24 +5871,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2125190276646043899"
  },
  {
-  "id": "2125265105042686046",
-  "title": "Gemini singing Scarborough Fair generated with Python code",
-  "title_zh": "Gemini 使用纯 Python 代码演绎斯卡伯勒集市",
-  "category": "particles",
-  "author": {
-   "handle": "Reena_Lin",
-   "name": "Reena Lin"
-  },
-  "postUrl": "https://x.com/Reena_Lin/status/2125265105042686046",
-  "createdAt": "2026-11-24T16:27:41.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2125265105042686046/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2125265105042686046/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2125265105042686046"
- },
- {
   "id": "2125271024287515114",
   "title": "Same prompt test with Gemini 4 Carbon",
   "title_zh": "Gemini 4 Carbon 同提示词生成测试",
@@ -6165,24 +5887,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2125271024287515114/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2125271024287515114"
- },
- {
-  "id": "2125275187268796832",
-  "title": "Audio reactive generative visual pipeline coded by Gemini",
-  "title_zh": "Gemini 基于音频与画面生成的代码视觉特效",
-  "category": "particles",
-  "author": {
-   "handle": "JohnnyWang8802",
-   "name": "Johnny Wang"
-  },
-  "postUrl": "https://x.com/JohnnyWang8802/status/2125275187268796832",
-  "createdAt": "2026-11-24T17:07:45.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2125275187268796832/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2125275187268796832/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2125275187268796832"
  },
  {
   "id": "2125322475798192177",
@@ -6587,24 +6291,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2126445523355787328"
  },
  {
-  "id": "2126459223605166182",
-  "title": "A flying roadster concept launching off a ramp",
-  "title_zh": "发射并悬停的飞行跑车概念设计",
-  "category": "explainer",
-  "author": {
-   "handle": "0xCortexl",
-   "name": "Cortex"
-  },
-  "postUrl": "https://x.com/0xCortexl/status/2126459223605166182",
-  "createdAt": "2026-11-27T23:32:41.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126459223605166182/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126459223605166182/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2126459223605166182"
- },
- {
   "id": "2126591745131786427",
   "title": "Cinematic camera lens film generated by three models",
   "title_zh": "三款模型生成的电影质感相机镜头短片",
@@ -6804,24 +6490,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127008446570512655/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127008446570512655"
- },
- {
-  "id": "2127070853452140761",
-  "title": "Prisoner's dilemma tournament results with Gemini 4",
-  "title_zh": "Gemini 4 模型的囚徒困境锦标赛结果",
-  "category": "comparison",
-  "author": {
-   "handle": "juneja_soham",
-   "name": "Soham Juneja"
-  },
-  "postUrl": "https://x.com/juneja_soham/status/2127070853452140761",
-  "createdAt": "2026-11-29T16:03:05.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127070853452140761/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127070853452140761/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2127070853452140761"
  },
  {
   "id": "2127123033449996477",
@@ -7227,6 +6895,42 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128401307325317364"
  },
  {
+  "id": "2128465701849424260",
+  "title": "Comparison of models building a 3D dollhouse",
+  "title_zh": "对比模型生成Three.js三维剖面玩具屋",
+  "category": "comparison",
+  "author": {
+   "handle": "marcthecreatorr",
+   "name": "Marcel"
+  },
+  "postUrl": "https://x.com/marcthecreatorr/status/2128465701849424260",
+  "createdAt": "2026-12-03T12:25:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128465701849424260/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128465701849424260/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128465701849424260"
+ },
+ {
+  "id": "2128498354829037755",
+  "title": "Twelve-hour agent coding benchmark results",
+  "title_zh": "12小时智能体代码基准评测结果",
+  "category": "data-viz",
+  "author": {
+   "handle": "fomoebka",
+   "name": "fomoebka"
+  },
+  "postUrl": "https://x.com/fomoebka/status/2128498354829037755",
+  "createdAt": "2026-12-03T14:35:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128498354829037755/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128498354829037755/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128498354829037755"
+ },
+ {
   "id": "2128523785238413677",
   "title": "Tokyo Shuto Expressway driving game in Three.js",
   "title_zh": "Three.js 制作的东京首都高驾驶游戏",
@@ -7298,5 +7002,298 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128561980344549830/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128561980344549830"
+ },
+ {
+  "id": "2128874605985014236",
+  "title": "Multi-tier agent architecture for engineering workflows",
+  "title_zh": "工程工作流的多智能体分层架构蓝图",
+  "category": "explainer",
+  "author": {
+   "handle": "m4lkxx",
+   "name": "m4lka"
+  },
+  "postUrl": "https://x.com/m4lkxx/status/2128874605985014236",
+  "createdAt": "2026-12-04T15:30:33.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128874605985014236/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128874605985014236/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2128874605985014236"
+ },
+ {
+  "id": "2129068450081292694",
+  "title": "Comparison of models building a brass clockwork orrery",
+  "title_zh": "对比多款模型生成黄铜发条机械天体仪",
+  "category": "comparison",
+  "author": {
+   "handle": "teddyaisi",
+   "name": "Teddy"
+  },
+  "postUrl": "https://x.com/teddyaisi/status/2129068450081292694",
+  "createdAt": "2026-12-05T04:20:49.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129068450081292694/video.mp4",
+  "promptShared": true,
+  "promptText": "Gemini 4 Neon vs Gemini 4 Carbon vs Claude Opus 5.5 vs GPT-6.2-Astra\n\nI gave all four the exact same prompt: build a photorealistic brass clockwork orrery inside a Victorian observatory during a midnight thunderstorm using Three.js WebGPU and TSL.\n\n3 rounds of visual feedback (~1h+ each, API est.):\n- Gemini 4 Neon: 1h 6m 6s ($11.27)\n- Gemini 4 Carbon: 1h 4m 50s ($11.84)\n- Claude Opus 5.5: 1h 49m 47s ($41.57)\n- GPT-6.2-Astra: 1h 4m 51s ($19.05)\n\nWhich one do you like most? 👇♥️",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129068450081292694/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129068450081292694"
+ },
+ {
+  "id": "2129259310886580311",
+  "title": "Procedural 3D table tennis game in Three.js",
+  "title_zh": "Three.js 单文件纯代码生成的 3D 乒乓球游戏",
+  "category": "game",
+  "author": {
+   "handle": "DanjiTosaka",
+   "name": "DANJI"
+  },
+  "postUrl": "https://x.com/DanjiTosaka/status/2129259310886580311",
+  "createdAt": "2026-12-05T16:59:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129259310886580311/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129259310886580311/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129259310886580311"
+ },
+ {
+  "id": "2129305948967633095",
+  "title": "Multi-agent toolkit overview for Gemini 4 Neon",
+  "title_zh": "Gemini 4 Neon多智能体工具集概览",
+  "category": "explainer",
+  "author": {
+   "handle": "kurisinaa",
+   "name": "kurisina"
+  },
+  "postUrl": "https://x.com/kurisinaa/status/2129305948967633095",
+  "createdAt": "2026-12-05T20:04:33.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129305948967633095/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129305948967633095/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129305948967633095"
+ },
+ {
+  "id": "2129454770297688133",
+  "title": "Model comparison generating 3D Gaussian splatting diorama",
+  "title_zh": "生成3D高斯泼溅立体场景的多模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "teddyaisi",
+   "name": "Teddy"
+  },
+  "postUrl": "https://x.com/teddyaisi/status/2129454770297688133",
+  "createdAt": "2026-12-06T05:55:55.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129454770297688133/video.mp4",
+  "promptShared": true,
+  "promptText": "Gemini 4 Neon vs Gemini 4 Carbon vs Claude Opus 5.5 vs GPT-6.2-Astra\n\nBuild a rainy ramen alley diorama using real-time 3D Gaussian Splatting from scratch + 400x400 Bayer-dithered pixel art.\n\nNo 3D meshes, no .ply scans, no textures. \n150k-360k procedural splats each.\n\nWho wins? ♥️👇",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129454770297688133/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129454770297688133"
+ },
+ {
+  "id": "2129498691363115088",
+  "title": "Blueprint for running multi-agent AI teams",
+  "title_zh": "运行多智能体团队的工程架构蓝图",
+  "category": "explainer",
+  "author": {
+   "handle": "jonson_coder",
+   "name": "Jonson"
+  },
+  "postUrl": "https://x.com/jonson_coder/status/2129498691363115088",
+  "createdAt": "2026-12-06T08:50:26.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129498691363115088/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129498691363115088/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129498691363115088"
+ },
+ {
+  "id": "2129609346275295626",
+  "title": "Controlling a robotic arm using Gemini 4",
+  "title_zh": "使用Gemini 4控制机械臂系统",
+  "category": "ui-demo",
+  "author": {
+   "handle": "starmexxx",
+   "name": "starmex"
+  },
+  "postUrl": "https://x.com/starmexxx/status/2129609346275295626",
+  "createdAt": "2026-12-06T16:10:09.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129609346275295626/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129609346275295626/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129609346275295626"
+ },
+ {
+  "id": "2129618898156732737",
+  "title": "Robot arm simulation workflow in Gemini 4",
+  "title_zh": "Gemini 4驱动的机械臂模拟开发流程",
+  "category": "explainer",
+  "author": {
+   "handle": "fluixoo",
+   "name": "Fluixo"
+  },
+  "postUrl": "https://x.com/fluixoo/status/2129618898156732737",
+  "createdAt": "2026-12-06T16:48:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129618898156732737/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129618898156732737/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129618898156732737"
+ },
+ {
+  "id": "2129629443840712797",
+  "title": "Parallel agent swarms in Google Antigravity",
+  "title_zh": "Google Antigravity 并行智能体工作流演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "_Vasilievich_",
+   "name": "Ray | AI & Game Tech"
+  },
+  "postUrl": "https://x.com/_Vasilievich_/status/2129629443840712797",
+  "createdAt": "2026-12-06T17:30:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129629443840712797/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129629443840712797/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129629443840712797"
+ },
+ {
+  "id": "2129698429505056914",
+  "title": "Snowy midnight Japanese onsen diorama in Three.js",
+  "title_zh": "Three.js 雪夜日式温泉场景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "lomdaso",
+   "name": "jensen"
+  },
+  "postUrl": "https://x.com/lomdaso/status/2129698429505056914",
+  "createdAt": "2026-12-06T22:04:08.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129698429505056914/video.mp4",
+  "promptShared": true,
+  "promptText": "Gemini 4 Neon vs Gemini 4 Carbon vs Claude Opus 5.5 vs GPT-6.2-Astra\n\nBuild a snowy midnight Japanese onsen diorama in Three.js using a from-scratch 3D Gaussian Splatting engine.\n#ClaudeCode #ChatGPT #OpenAI #Anthropic #ai",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129698429505056914/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129698429505056914"
+ },
+ {
+  "id": "2129711074647634060",
+  "title": "Demo of Gemini 4 robotics engineering system",
+  "title_zh": "Gemini 4机器人工程系统演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "noisyb0y1",
+   "name": "Noisy"
+  },
+  "postUrl": "https://x.com/noisyb0y1/status/2129711074647634060",
+  "createdAt": "2026-12-06T22:54:22.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129711074647634060/video.mp4",
+  "promptShared": false,
+  "featured": 6,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129711074647634060/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129711074647634060"
+ },
+ {
+  "id": "2129764254542876899",
+  "title": "Ramen shop generation comparison across four models",
+  "title_zh": "四款模型生成拉面馆效果横向对比",
+  "category": "comparison",
+  "author": {
+   "handle": "BilalGreyrat",
+   "name": "Kairoth"
+  },
+  "postUrl": "https://x.com/BilalGreyrat/status/2129764254542876899",
+  "createdAt": "2026-12-07T02:25:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129764254542876899/video.mp4",
+  "promptShared": true,
+  "promptText": "Gemini 4 Neon vs Gemini 4 Carbon vs Opus 5.5 vs Gpt 6.2 Astra \nSame prompt \nGenerate a ramen shop",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129764254542876899/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129764254542876899"
+ },
+ {
+  "id": "2129834016950128705",
+  "title": "Three AI rendering methods for an oil-paper umbrella short",
+  "title_zh": "三种不同 AI 技术实现油纸伞短片对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Nianhog",
+   "name": "廿宏"
+  },
+  "postUrl": "https://x.com/Nianhog/status/2129834016950128705",
+  "createdAt": "2026-12-07T07:02:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129834016950128705/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129834016950128705/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129834016950128705"
+ },
+ {
+  "id": "2129917313663057970",
+  "title": "Four Chinese website interface designs",
+  "title_zh": "使用Gemini生成的四款纯中文网页UI",
+  "category": "ui-demo",
+  "author": {
+   "handle": "lionman888888",
+   "name": "狮子歌歌歌"
+  },
+  "postUrl": "https://x.com/lionman888888/status/2129917313663057970",
+  "createdAt": "2026-12-07T12:33:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129917313663057970/video.mp4",
+  "promptShared": true,
+  "promptText": "也许你还没有意识到\nGemini Neon / Carbon\n现在做纯中文网页 UI 已经有多强了！\n\n很多模型做英文设计看着很大气、很有大牌感\n但只要一切换到中文\n字体死板、排版土气、满屏圆角模板\n\n我用 Gemini 4 连做了 4 个跨度很大的纯中文网站\n从冷黑户外、东方手卷民宿到高奢护肤和潮玩盲盒\n中文排版审美和交互完成度全都稳稳立住了\n\n想把 Gemini 这套中文 UI 能力彻底发挥出来\n分享 3 个最管用的心得：\n1. 前期别用巨量提示词把设计限制太死\n2. 不要直接喂参考网站\n3. 强调拉开中文字重反差\n\n平时直接复制这句喂给 Gemini 起手就行：\n「做一个纯中文的【行业/品牌】官网。先别套常规企业站模板，整体往【某种大牌/美学】的气质靠，保持 80% 以上克制留白，拉开中文字重粗细反差，并设计 1 个贴合行业的真实网页交互。先把首版视觉框架做出来，我们再往里填内容。」\n\n4 个成品测试站我都挂上了\n可以直接点进去体验\n（单页 HTML，右键看源码也能参考结构）：\n户外机能：https://lionmanlabs.top/ui/shanye/\n山水民宿：https://lionmanlabs.top/ui/yunqi/\n高奢护肤：https://lionmanlabs.top/ui/lumiere/\n潮玩盲盒：https://lionmanlabs.top/ui/popupu/",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129917313663057970/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129917313663057970"
+ },
+ {
+  "id": "2130313748900426041",
+  "title": "Robotics engineering setup built with Gemini 4",
+  "title_zh": "基于 Gemini 4 的机器人工程开发工作流",
+  "category": "explainer",
+  "author": {
+   "handle": "zynexsol",
+   "name": "Zynex"
+  },
+  "postUrl": "https://x.com/zynexsol/status/2130313748900426041",
+  "createdAt": "2026-12-08T14:49:11.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2130313748900426041/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2130313748900426041/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2130313748900426041"
+ },
+ {
+  "id": "2130348501728895363",
+  "title": "Automated robotics marketing workflow demo",
+  "title_zh": "机器人营销自动化工作流演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "noisyb0y1",
+   "name": "Noisy"
+  },
+  "postUrl": "https://x.com/noisyb0y1/status/2130348501728895363",
+  "createdAt": "2026-12-08T17:07:17.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2130348501728895363/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2130348501728895363/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2130348501728895363"
  }
 ]

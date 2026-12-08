@@ -2,20 +2,19 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-100 Gemini 4 Carbon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Carbon on SandBase Lab. New to prompting Carbon? Start with the [prompt guide](prompt-guide.md).
+97 Gemini 4 Carbon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Carbon on SandBase Lab. New to prompting Carbon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (8)
-- [Motion graphics](#motion-graphics) (13)
+- [Motion graphics](#motion-graphics) (11)
 - [Games](#game) (3)
-- [Product UI](#ui-demo) (3)
+- [Product UI](#ui-demo) (4)
 - [Particles & shapes](#particles) (1)
 - [Charts & diagrams](#data-viz) (1)
 - [Explainers](#explainer) (2)
-- [Anime](#anime) (1)
 - [Tests & comparisons](#comparison) (65)
-- [Model showcases](#showcase) (3)
+- [Model showcases](#showcase) (2)
 
 <a id="3d-scene"></a>
 
@@ -286,18 +285,6 @@ Gemini 4 Carbon - Piano sonata movement in the style of Beethoven. This is an im
 Prompt: “In LilyPond, write the opening movement of a piano sonata (in sonata-allegro form) in the style of Beethoven. Return only the code block.”
 ```
 
-### Showcase video generated with Gemini 4 Carbon
-
-[@husky__create](https://x.com/husky__create/status/2120698249644536114) · 1:00 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2120698249644536114/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2120698249644536114?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-Gemini 4 Carbonにも動画を作ってもろた
-Antigravityから簡単な指示を出すだけで完成🐺
-
-プロンプト：
-あなたができるようになったことを、最大限アピールするような動画を見せてください。その動画自体も、あなたができる最強の動画を見せてほしいです。GSAPやThree.jsを使用してリッチなアニメーションにするもよし。Blenderを操作して細部まで作り込まれた３Dアニメーションを作るもよし。 1分。16:9。作った動画はMP4で書き出してください。
-```
-
 ### Project demo created with Gemini 4 Carbon
 
 [@IamEmily2050](https://x.com/IamEmily2050/status/2122530276182274435) · 1:00 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2122530276182274435/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2122530276182274435?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
@@ -321,22 +308,6 @@ Gemini 4 Carbon 是吧？干了 36 分钟是吧？
 找 GPT 6.2 Astra 画了一下，提示词就一句话，做一个秦始皇骑单车巡视六国的 svg 动画，我觉得比 Carbon 好多了，还是老实做哈基米吧！
 
 另外，不得不吐槽一句，Astra 确实慢啊，在 Codex 里只能跑到 9～14 tps，看来以后急活还真不能找他做了呀，哈哈哈
-```
-
-### Motion graphics concept short film by Gemini Neon
-
-[@walter201230pro](https://x.com/walter201230pro/status/2123367292042203600) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2123367292042203600/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2123367292042203600?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-谷歌疯了，发模型的速度快的惊人。
-
-一度怀疑这发布的是大模型吗？发布大模型的节奏是这样的？  
-
-总体体验下来，neno 很不错，速度快，不像 carbon 那么龟速，干活质量也可以，达到了综合平衡，主要还有就是量足，感觉怎么用都用不完。推荐。  
-
-下面这个视频也是 neno 一键出的，也把提示词给到大家，后面新模型出来了，想看这个模型的视频能力怎么样，直接可以用这句提示词测试。  
-
-提示词：请从零创作并导出一部约 20 秒的 16:9（1920×1080，60fps）Motion Graphics 概念短片，主题围绕你作为「Gemini 4  Neon」的视觉与动效表达力，具体创意、分镜和音乐编排由你自主导演。
 ```
 
 ### Custom video created for Leviwoyun
@@ -488,6 +459,41 @@ Stop scrolling and thinking this isn't real. Skip Netflix tonight and launch you
 All you need to set up your own trading desk is in the article below 👇
 ```
 
+### Four Chinese website interface designs
+
+[@lionman888888](https://x.com/lionman888888/status/2129917313663057970) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129917313663057970/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129917313663057970?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+也许你还没有意识到
+Gemini Neon / Carbon
+现在做纯中文网页 UI 已经有多强了！
+
+很多模型做英文设计看着很大气、很有大牌感
+但只要一切换到中文
+字体死板、排版土气、满屏圆角模板
+
+我用 Gemini 4 连做了 4 个跨度很大的纯中文网站
+从冷黑户外、东方手卷民宿到高奢护肤和潮玩盲盒
+中文排版审美和交互完成度全都稳稳立住了
+
+想把 Gemini 这套中文 UI 能力彻底发挥出来
+分享 3 个最管用的心得：
+1. 前期别用巨量提示词把设计限制太死
+2. 不要直接喂参考网站
+3. 强调拉开中文字重反差
+
+平时直接复制这句喂给 Gemini 起手就行：
+「做一个纯中文的【行业/品牌】官网。先别套常规企业站模板，整体往【某种大牌/美学】的气质靠，保持 80% 以上克制留白，拉开中文字重粗细反差，并设计 1 个贴合行业的真实网页交互。先把首版视觉框架做出来，我们再往里填内容。」
+
+4 个成品测试站我都挂上了
+可以直接点进去体验
+（单页 HTML，右键看源码也能参考结构）：
+户外机能：https://lionmanlabs.top/ui/shanye/
+山水民宿：https://lionmanlabs.top/ui/yunqi/
+高奢护肤：https://lionmanlabs.top/ui/lumiere/
+潮玩盲盒：https://lionmanlabs.top/ui/popupu/
+```
+
 <a id="particles"></a>
 
 ## Particles & shapes
@@ -608,20 +614,6 @@ do it in one evening: install, change the 4 settings, run one /swarm on a real t
 paste it into antigravity and please don't lose it ↓
 ```
 
-<a id="anime"></a>
-
-## Anime
-
-### Pixel art of a cheetah running
-
-[@duke_mv](https://x.com/duke_mv/status/2113018068981182659) · 0:16 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113018068981182659/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2113018068981182659?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-Gemini 4 Carbon - 640x360 pixel art of cheetah running(thats the whole prompt)
-
-This is the best output I've got with this prompt compared to all the frontier models till now.
-```
-
 <a id="comparison"></a>
 
 ## Tests & comparisons
@@ -640,20 +632,6 @@ same prompt: build 3d cycle riding cow using three.js
 grok 4.7's cow looks like it came straight from mars 😭
 
 we were supposed to get grok 4.8 this months @elonmusk please release the model
-```
-
-### Pixel art running cheetah model comparison
-
-[@duke_mv](https://x.com/duke_mv/status/2113616533939466734) · 0:12 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2113616533939466734/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2113616533939466734?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-Gemini 4 Carbon vs Opus 5.5 vs GPT 6 Astra
-
-In my opinion Gemini 4 Carbon's output is significantly better than the other two, what do you guys think?
-
-Prompt - 640x360 pixel art of cheetah running
-
-Credits - @HarshithLucky3
 ```
 
 ### Pouring beer interactive 3D webpage comparison
@@ -1254,23 +1232,6 @@ The Three.js task: a copper-red octopus reaches out, grips a rocky ledge and pul
 Which octopus makes the arm grip and body pull feel most connected? 👇
 ```
 
-### Pelican riding a bicycle across nine models
-
-[@Emproof31825](https://x.com/Emproof31825/status/2121838448940286326) · 4:07 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2121838448940286326/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121838448940286326?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-同一个提示词，9 个顶级大模型同台手搓「鹈鹕骑自行车」2D SVG 动画！🚲🦩 不吹不黑，全是本地 CLI 实跑数据👇
-
-⚡ 速度之王：Grok 4.7 (low-fast) 只用 32.2 秒 交卷（162行），Opus 5.5 74.8 秒紧随其后；
- 🎨 体量卷王：Gemini 4 Argon 直接干出 950 行（双腿+翅膀逆向运动学 IK + 5层视差 + 变速按铃）；Gemini 4 Carbon 也写了 829 行；
- 🖥️ 全栈装修王：阿里新出的 Qwen 4-Max-Preview 写了 633 行，直接给你整了个带毛玻璃导航和 HUD 仪表盘的小应用（而且我实测它逻辑推理比 Qwen 3.8 快了 3.75 倍，写 Python 并发缓存一次跑通单测！）；
- 📰 极简海报派：GPT-6-Astra（330行）走莫兰迪绿画报风，克制又高级。
-
-👉 评论区投票：你觉得 9 宫格里哪只鹈鹕骑得最像真的？扣编号我把测试详情发你！
-
-#AI大模型 #千问4 #Qwen4 #GPT6 #ClaudeOpus #Gemini4 #程序员 #AI编程 #前端动画 #科技测评
-```
-
 ### Tuareg portrait video recreation comparison
 
 [@leaf_sanren](https://x.com/leaf_sanren/status/2121896725103407413) · 0:10 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2121896725103407413/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121896725103407413?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
@@ -1288,18 +1249,6 @@ Which octopus makes the arm grip and body pull feel most connected? 👇
    - **生图**：`Intimate candid documentary close-up portrait in warm Sahara desert sunlight, 9:16 vertical. A weather-tanned Tuareg young man wrapped tightly in coarse faded dusty indigo-blue cotton turban and face veil covering nose and mouth, fine desert sand dust grains speckled naturally across brow creases and eyelashes, eyes lowered/closed gently against blowing wind, 85mm telephoto lens f/2.8, blurred sunlit ochre dune horizon behind, raw skin pores, unretouched 35mm documentary realism.`
    - **Muse**：`85mm 中长焦贴近人文纪录片固定特写微晃，粗犷干燥的沙漠风把细沙粒吹过青年紧裹着的褪色靛蓝粗布头巾与额间沙尘皮肤，他闭眼承受风沙片刻后缓缓睁开平静深邃的双眼微微偏头避风。严格一镜到底，不要过度磨皮、不要商业广告打光。`
    - **Seedance**：`Documentary telephoto close-up in windy desert daylight; fine golden sand dust drifts across dusty indigo cotton turban and weathered brow as man slowly opens calm eyes.`
-```
-
-### Lava flow comparison in Three.js across models
-
-[@teddyaisi](https://x.com/teddyaisi/status/2121977175612219870) · 0:20 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2121977175612219870/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2121977175612219870?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-Gemini 4 Carbon vs Gemini 4 Argon vs Gemini 4 Hydrogen
-
-The Three.js task: thick lava swells, splits its dark crust and folds down rock steps in a violet basalt gorge at twilight. 
-
-Which version best conveys the lava’s weight as it bulges and spills over each ledge? 👇
 ```
 
 ### Comparison of four AI models generating icy cathedral
@@ -1363,25 +1312,6 @@ GPT-6.1 Sol was the cheapest and the fastest of all four. 😱
 Almost 3x cheaper and almost 3x faster than Gemini 4 Carbon.
 
 Which one would you pick? 👀
-```
-
-### Four model comparison of Three.js humpback whale breach
-
-[@teddyaisi](https://x.com/teddyaisi/status/2122544449968373997) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2122544449968373997/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2122544449968373997?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-Claude Fable 5.2 vs Gemini 4 Carbon vs GPT-6-Astra vs Gemini 4 Hydrogen
-
-Same prompt. Build a 20-second Three.js humpback whale breach off Icelandic basalt stacks, from bursting out of the swell and rolling mid-air to a broadside slam and final tail lift.
-
-Claude Fable 5.2 (Top left): $19.07 · 71m29s · xhigh
-Gemini 4 Carbon (Top right): $13.11 · 163m18s · high
-GPT-6-Astra (Bottom left): $11.10 · 72m45s · xhigh
-Gemini 4 Hydrogen (Bottom right): $4.27 · 37m27s · xhigh
-
-Fable 5.2 runs 4.5x Hydrogen's API spend for better lighting and a cleaner final beat. 
-
-Which one would you actually pay for?👇
 ```
 
 ### Side-by-side comparison of peacock generations
@@ -1776,23 +1706,63 @@ Introducing craftBench: 2M human judgments for 30 models on 100 building prompts
 All evaluated dimensions, judgements, prompts and outputs on http://benchmark.ai/llm-to-minecraft
 ```
 
+### Comparison of models building a brass clockwork orrery
+
+[@teddyaisi](https://x.com/teddyaisi/status/2129068450081292694) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129068450081292694/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129068450081292694?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Gemini 4 Neon vs Gemini 4 Carbon vs Claude Opus 5.5 vs GPT-6.2-Astra
+
+I gave all four the exact same prompt: build a photorealistic brass clockwork orrery inside a Victorian observatory during a midnight thunderstorm using Three.js WebGPU and TSL.
+
+3 rounds of visual feedback (~1h+ each, API est.):
+- Gemini 4 Neon: 1h 6m 6s ($11.27)
+- Gemini 4 Carbon: 1h 4m 50s ($11.84)
+- Claude Opus 5.5: 1h 49m 47s ($41.57)
+- GPT-6.2-Astra: 1h 4m 51s ($19.05)
+
+Which one do you like most? 👇♥️
+```
+
+### Model comparison generating 3D Gaussian splatting diorama
+
+[@teddyaisi](https://x.com/teddyaisi/status/2129454770297688133) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129454770297688133/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129454770297688133?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Gemini 4 Neon vs Gemini 4 Carbon vs Claude Opus 5.5 vs GPT-6.2-Astra
+
+Build a rainy ramen alley diorama using real-time 3D Gaussian Splatting from scratch + 400x400 Bayer-dithered pixel art.
+
+No 3D meshes, no .ply scans, no textures. 
+150k-360k procedural splats each.
+
+Who wins? ♥️👇
+```
+
+### Snowy midnight Japanese onsen diorama in Three.js
+
+[@lomdaso](https://x.com/lomdaso/status/2129698429505056914) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129698429505056914/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129698429505056914?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Gemini 4 Neon vs Gemini 4 Carbon vs Claude Opus 5.5 vs GPT-6.2-Astra
+
+Build a snowy midnight Japanese onsen diorama in Three.js using a from-scratch 3D Gaussian Splatting engine.
+#ClaudeCode #ChatGPT #OpenAI #Anthropic #ai
+```
+
+### Ramen shop generation comparison across four models
+
+[@BilalGreyrat](https://x.com/BilalGreyrat/status/2129764254542876899) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2129764254542876899/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2129764254542876899?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
+
+```text
+Gemini 4 Neon vs Gemini 4 Carbon vs Opus 5.5 vs Gpt 6.2 Astra 
+Same prompt 
+Generate a ramen shop
+```
+
 <a id="showcase"></a>
 
 ## Model showcases
-
-### Thirty-second professional motion graphics animation
-
-[@Genysis_Ai_26](https://x.com/Genysis_Ai_26/status/2112909613788230013) · 1:13 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2112909613788230013/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon/2112909613788230013?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-carbon&utm_content=prompt-index)
-
-```text
-GEMINI 4 CARBON 
-
-Prompt: Create a professional motion graphics 30 seconds.
-
-And honestly it's crazy good just needs little more promoting and definitely it can reach opus 5.5 level.
-
-So yeah, it can dethrone opus 5.5 considering it's just first checkpoint.
-```
 
 ### A bicycle riding a cow in Three.js
 
